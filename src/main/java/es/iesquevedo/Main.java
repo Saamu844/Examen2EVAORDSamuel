@@ -8,12 +8,14 @@ import es.iesquevedo.service.ClienteService;
 import es.iesquevedo.service.VentaService;
 import es.iesquevedo.service.VideojuegoService;
 import es.iesquevedo.ui.ControladorConsola;
+import org.jboss.weld.Container;
 import org.jboss.weld.environment.se.Weld;
 import org.jboss.weld.environment.se.WeldContainer;
 
 import java.util.Scanner;
 
 public class Main {
+
     private static final Scanner entrada = new Scanner(System.in);
     private static final ClienteRepository clienteRepository = new ClienteRepository();
     private static final VentaRepository ventaRepository = new VentaRepository();
