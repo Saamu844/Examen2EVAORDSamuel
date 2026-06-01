@@ -8,6 +8,8 @@ import es.iesquevedo.service.ClienteService;
 import es.iesquevedo.service.VentaService;
 import es.iesquevedo.service.VideojuegoService;
 import es.iesquevedo.ui.ControladorConsola;
+import org.jboss.weld.environment.se.Weld;
+import org.jboss.weld.environment.se.WeldContainer;
 
 import java.util.Scanner;
 
